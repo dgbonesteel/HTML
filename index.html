@@ -1,0 +1,16 @@
+<!doctype html>
+<head>
+  <link rel="stylesheet" href="style.css">
+  <title>Unit Converter for KM to Miles / Miles to KM</title>
+</head>
+<body>
+<h1>Unit Converter</h1>
+<label for="userInput"></label><input type="number" id="userInput" placeholder="Enter number...">
+<label for="unit"></label><select id="unit">
+  <option value="milesToKm">Miles to Kilometers</option>
+  <option value="kmToMiles">Kilometers to Miles</option>
+</select>
+<button onclick="convert()">Convert</button>
+<p>Result: <span id="resultElement">0</span></p>
+</body>
+<script src="script.js"></script>
